@@ -16,6 +16,8 @@ const GLOSSARY = { RAG: 'Retrieval-Augmented Generation' };
 const COLUMNS = ['UI', 'API', 'AI', 'DATA'];
 
 const MATRIX = [
+  { project: 'UPrompt', has: [true, true, false, true] },
+  { project: 'Hollerith', has: [true, false, true, true] },
   { project: 'WhisperFlix', has: [true, true, false, true] },
   { project: 'Vynix', has: [false, false, true, false] },
   { project: 'ProcesG', has: [true, true, false, true] },

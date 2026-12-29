@@ -1,10 +1,50 @@
 import React, { useState } from 'react';
-import { Film, SquarePlay, Briefcase, Bot, Rocket, Plus, ChevronDown, ArrowUpRight } from 'lucide-react';
+import { MessageSquareQuote, Mic, Film, SquarePlay, Briefcase, Bot, Rocket, Plus, ChevronDown, ArrowUpRight } from 'lucide-react';
 
 /* 03 / SELECTED PROJECTS — indexed ledger. Rows carrying a role reuse the
    elbow connector from the experience section. */
 
 const PROJECTS = [
+  {
+    id: 'uprompt',
+    Icon: MessageSquareQuote,
+    title: 'UPrompt',
+    status: 'LIVE',
+    tone: 'live',
+    live: 'https://www.uprompt.in/',
+    role: {
+      title: 'Creator',
+      meta: 'Current · AI prompt library',
+      Icon: MessageSquareQuote,
+    },
+    points: [
+      'Built Underrated Prompts, a community library for sharing and ranking creative AI prompts and skills.',
+      'Designed a static-first AWS architecture that serves reads from CloudFront, never the database.',
+      'Implemented Google sign-in, creator profiles, and example image uploads.',
+      'Created a review queue that every submission passes before going live.',
+      'Developed search plus trending and popularity feeds, refreshed every minute.',
+    ],
+    tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Node.js', 'Hono', 'PostgreSQL', 'AWS Lambda', 'CloudFront'],
+  },
+  {
+    id: 'hollerith',
+    Icon: Mic,
+    title: 'Hollerith',
+    status: 'BUILDING',
+    tone: 'cobalt',
+    role: {
+      title: 'Creator',
+      meta: 'Current · AI assistant for Windows',
+      Icon: Mic,
+    },
+    points: [
+      'Building a Windows assistant that takes typed or spoken requests and works across apps one step at a time.',
+      'Designed an approval-first flow where every write is previewed, approved once, and verified in the target window.',
+      'Running Whisper speech recognition locally, so voice audio stays on the PC.',
+      'Added a global Stop shortcut and named projects with resumable Codex conversations.',
+    ],
+    tags: ['C#', '.NET 10', 'WPF', 'SQLite', 'UI Automation', 'Whisper', 'React', 'TypeScript'],
+  },
   {
     id: 'whisperflix',
     Icon: Film,
@@ -215,7 +255,7 @@ const Project = (props) => {
 };
 
 const Sideprojects = () => {
-  const [openIds, setOpenIds] = useState(['procesg', 'aevora']);
+  const [openIds, setOpenIds] = useState(['uprompt', 'hollerith', 'procesg', 'aevora']);
 
   const toggle = (id) =>
     setOpenIds((ids) => (ids.includes(id) ? ids.filter((x) => x !== id) : ids.concat(id)));
@@ -248,7 +288,7 @@ const Sideprojects = () => {
       ))}
 
       <p className="px-5 sm:px-6 py-4 text-[11.5px] text-graphite">
-        Fig. 04 — Five selected products and evolving systems.
+        Fig. 04 — Seven selected products and evolving systems.
       </p>
     </section>
   );
