@@ -4,11 +4,11 @@ import { Code2, PanelTop, Server, Database, Wrench, Plus, Info } from 'lucide-re
 /* 04 / CORE STACK — grouped tool index plus Fig. 05, the capability matrix. */
 
 const GROUPS = [
-  { Icon: Code2, label: 'Languages', tools: ['C++', 'JavaScript', 'TypeScript', 'Python'] },
-  { Icon: PanelTop, label: 'Interface', tools: ['HTML5', 'CSS3', 'React', 'Tailwind CSS', 'Vite', 'Framer Motion'] },
-  { Icon: Server, label: 'Backend', tools: ['Node.js', 'Express.js', 'REST APIs'] },
-  { Icon: Database, label: 'Data', tools: ['MongoDB', 'PostgreSQL', 'Prisma', 'Vector DB', 'RAG'] },
-  { Icon: Wrench, label: 'Tooling', tools: ['Git', 'Postman', 'Google OAuth', 'OpenRouter'] },
+  { Icon: Code2, label: 'Languages', tools: ['C++', 'JavaScript', 'TypeScript', 'Python', 'C#'] },
+  { Icon: PanelTop, label: 'Interface', tools: ['HTML5', 'CSS3', 'React', 'Tailwind CSS', 'Vite', 'Framer Motion', 'WPF'] },
+  { Icon: Server, label: 'Backend', tools: ['Node.js', 'Express.js', 'REST APIs', 'Hono', '.NET'] },
+  { Icon: Database, label: 'Data', tools: ['MongoDB', 'PostgreSQL', 'SQLite', 'Prisma', 'Vector DB', 'RAG'] },
+  { Icon: Wrench, label: 'Tooling', tools: ['Git', 'Postman', 'Google OAuth', 'OpenRouter', 'AWS', 'Docker'] },
 ];
 
 const GLOSSARY = { RAG: 'Retrieval-Augmented Generation' };

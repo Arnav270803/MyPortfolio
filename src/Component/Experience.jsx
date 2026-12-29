@@ -19,13 +19,13 @@ const RECORDS = [
     id: 'boock',
     mark: 'B.',
     company: 'Boock.AI',
-    tenure: '8 mos · India · Remote',
+    tenure: '1 yr · India · Remote',
     status: 'CURRENT',
     tone: 'live',
     roles: [
       {
         title: 'Founding AI Engineer',
-        meta: 'Full-time · Mar 2026 — Present · 6 mos',
+        meta: 'Full-time · Mar 2026 — Present · 10 mos',
         Icon: Workflow,
         points: [
           "Building Boock.AI's agentic media pipeline — an end-to-end system that transforms books into cinematic audiovisual experiences.",
@@ -35,7 +35,7 @@ const RECORDS = [
       },
       {
         title: 'Founding Full Stack Engineer',
-        meta: 'Internship · Jan 2026 — Present · 8 mos',
+        meta: 'Internship · Jan 2026 — Present · 1 yr',
         Icon: Code2,
         points: [
           'Leading frontend and backend integration at Boock.AI.',
@@ -106,7 +106,7 @@ const RECORDS = [
     roles: [
       {
         title: 'Industrial Training — MERN Stack',
-        meta: 'Jul 2023 — Sep 2023 · Mohali, India',
+        meta: 'May 2024 — Jun 2024 · Mohali, India',
         Icon: GraduationCap,
         points: [
           'Built a full-stack image generation app on the MERN stack.',
